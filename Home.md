@@ -32,7 +32,11 @@ apple id to download shadowrocket
 and login only appstore not icloud 
 
 9/22 update zouchao0219@gmail.com	Aa00221199 [Purchased applications: shadowsocket, Quantumlt]
+
 9/22 update 79234457@qq.com	        Aa00221199
+
 9/22 update shareapid@gmail.com	        Share2200
+
 9/20 update smgyangfan02@163.com	15gongzhonghao:SMGfuli [Purchased applications: shadowsocket, Quantumlt]
+
 9/20 update mm-gzs@qq.com	        46Gongzhonghaokzddck
