@@ -7,7 +7,7 @@ as you all know shadowsocks was not working because govt found solution to block
 
 [click here to download video file](https://github.com/Shafqat905/New-shadow/raw/master/video%20file.zip)
 
-[click here to download V2ray](https://github.com/2dust/v2rayN/releases/download/2.40/v2rayN-Core.zip)
+[click here to download V2ray](https://github.com/2dust/v2rayN/releases/download/2.44/v2rayN-Core.zip)
 
 **Vpn for Phone:**
 
@@ -23,7 +23,7 @@ and in security select chacha20
 
 i hope you understand everything
 v2ray download link : click on this link and it will start download 
-[Click Here To Start Downloading V2ray Android](https://github.com/2dust/v2rayNG/releases/download/1.1.1/app-universal-release.apk)
+[Click Here To Start Downloading V2ray Android](https://github.com/2dust/v2rayNG/releases/download/1.1.5/app-universal-release.apk)
 
 ** vpn For Iphone**
 
