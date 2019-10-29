@@ -7,7 +7,7 @@ as you all know shadowsocks was not working because govt found solution to block
 
 [click here to download video file](https://github.com/Shafqat905/New-shadow/raw/master/video%20file.zip)
 
-[click here to download V2ray](https://github.com/2dust/v2rayN/releases/download/2.44/v2rayN-Core.zip)
+[click here to download V2ray](https://github.com/2dust/v2rayN/releases/download/2.47/v2rayN-Core.zip)
 
 **Vpn for Phone:**
 
