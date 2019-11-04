@@ -31,16 +31,10 @@ iphone users have to download shadowrocket applicationn from app store then they
 apple id to download shadowrocket
 and login only appstore not icloud 
 
-10/6 update yezetec001@outlook.com	201gongzhonghao:yezeTEC [purchased application: shadowsocket]
-
-10/11 update yezetec003@gmail.com	002gongzhonghao:yezeTEC [purchased applications: Quantumlt X, Quantumlt, 
-shadowsocket]
-
-10/11 update smgyangfan15@163.com	15gongzhonghao:SMGfuli [Purchased applications: shadowsocket, Quantumlt]
-
-10/11 update smgyangfan02@163.com	15gongzhonghao:SMGfuli [Purchased applications: shadowsocket, Quantumlt]
-
-10/2 update 79234457@qq.com	Aa00221188 [Purchased application: shadowsocket]
-
-9/20 update mm-gzs@qq.com	46Gongzhonghaokzddck
+	Hk556677 【已购应用: shadowsocket】
+10/23更新 账号：qimufx_usa@163.com	qimufxUSA1 【已购应用: shadowsocket】
+11/4更新 账号：kobelbj1412@gmail.com	IOSfuli77 【已购应用:Quantumlt X 、Quantumlt、 shadowsocket】
+11/4更新 smgyangfan15@163.com	08gongzhonghao:SMGfuli 【已购应用:Quantumlt X 、Quantumlt、 shadowsocket】
+11/4更新 smgyangfan02@163.com	16gongzhonghao:SMGfuli 【已购应用:Quantumlt X 、Quantumlt、 shadowsocket】
+9/20更新 mm-gzs@qq.com	46Gongzhonghaokzddck 【已购应用: shadowsocket】
 
