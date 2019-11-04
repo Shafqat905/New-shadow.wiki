@@ -31,7 +31,9 @@ iphone users have to download shadowrocket applicationn from app store then they
 apple id to download shadowrocket
 and login only appstore not icloud 
 
-	Hk556677 【已购应用: shadowsocket】
+10/23更新 账号 hongkong0759@hotmail.com  	Hk556677 【已购应用: shadowsocket】
+
+
 10/23更新 账号：qimufx_usa@163.com	qimufxUSA1 【已购应用: shadowsocket】
 
 
